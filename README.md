@@ -1,4 +1,4 @@
-# Neuro Octa-Bot 🧠🐙
+#                            Neuro Octa-Bot 🧠🐙
 **An Asynchronous, Threat-Safe Brain-Computer Interface for Soft Assistive Robotics.**
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
