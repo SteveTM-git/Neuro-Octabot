@@ -11,6 +11,11 @@ Traditional assistive robotics suffer from a critical flaw: they assume the user
 
 The **Neuro Octa-Bot** was engineered to completely rethink accessibility. By bridging raw EEG brainwaves with soft-robotic kinematics, this system allows individuals with severe neuromuscular impairments to physically interact with their environment using only cognitive focus. It prioritizes inherent mechanical compliance, absolute electrical stability, and a "Human-in-the-Loop" asynchronous software architecture.
 
+## 📸 Image
+
+<img width="418" height="575" alt="image" src="https://github.com/user-attachments/assets/3ffd595a-4a0a-4b6f-a339-0558a8e4d363" />
+
+
 ## ✨ Key Features
 * **Cognitive Telemetry:** Translates raw EEG attention metrics (via NeuroSky) into discrete robotic actuation states.
 * **Soft-Robotic Compliance:** Utilizes a custom 3D-printed, tendon-driven manipulator that organically curls around objects, completely eliminating the blunt-force risks of rigid metal arms.
